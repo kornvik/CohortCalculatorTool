@@ -4,7 +4,7 @@ A self-service cohort retention pipeline and dashboard.
 
 ## Motivation
 
-A/B tests measure short-term conversion, but retention curves reveal whether a product change actually sticks weeks later. A feature can win in the short term and quietly erode long-term retention — something A/B tests often miss entirely.
+A/B tests measure short-term conversion, but retention curves reveal whether a product change actually sticks weeks later. A feature can win in the short term and quietly erode long-term retention!
 
 This tool makes cohort retention analysis self-service: any team can upload their event log and immediately see retention curves, without waiting on a data analyst.
 
