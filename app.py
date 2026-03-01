@@ -153,14 +153,18 @@ ax2.plot(
     linewidth=2.5,
     label="Average",
 )
+lower = jk_plot["lower_ci"].fillna(jk_plot["mean_retention"])
+upper = jk_plot["upper_ci"].fillna(jk_plot["mean_retention"])
 ax2.fill_between(
     jk_plot["period"],
-    jk_plot["lower_ci"].fillna(jk_plot["mean_retention"]),
-    jk_plot["upper_ci"].fillna(jk_plot["mean_retention"]),
-    alpha=0.2,
-    color="black",
+    lower,
+    upper,
+    alpha=0.35,
+    color="orange",
     label=f"{int((1-ci_alpha)*100)}% CI (jackknife)",
 )
+ax2.plot(jk_plot["period"], lower, color="orange", linewidth=1, linestyle="--", alpha=0.7)
+ax2.plot(jk_plot["period"], upper, color="orange", linewidth=1, linestyle="--", alpha=0.7)
 
 ax2.set_xlabel("Periods Since Acquisition")
 ax2.set_ylabel("Retention Rate")
